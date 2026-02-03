@@ -1,0 +1,41 @@
+{
+  "name": "@classytic/browser-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser automation MCP server with Playwright test runner for AI-powered QA testing",
+  "main": "index.js",
+  "bin": {
+    "browser-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "src/"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "browser-automation",
+    "mcp",
+    "model-context-protocol",
+    "playwright",
+    "qa",
+    "testing",
+    "e2e",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "@playwright/mcp": "^0.0.62",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "playwright": "^1.58.0",
+    "ws": "^8.18.0",
+    "zod": "^4.0.0"
+  }
+}

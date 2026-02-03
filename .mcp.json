@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "browser-snap": {
+      "type": "http",
+      "url": "http://localhost:5001/mcp/snap"
+    },
+    "browser-playwright": {
+      "type": "http",
+      "url": "http://localhost:5001/mcp/playwright"
+    }
+  }
+}

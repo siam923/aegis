@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(node --check:*)",
+      "Bash(node -e:*)",
+      "WebFetch(domain:ai-sdk.dev)",
+      "Bash(powershell -Command:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}

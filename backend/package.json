@@ -1,0 +1,63 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "AI Hire Backend API",
+  "main": "src/server.js",
+  "type": "module",
+  "imports": {
+    "#src/*": "./src/*",
+    "#controllers/*": "./src/controllers/*",
+    "#lib/*": "./src/lib/*",
+    "#middleware/*": "./src/middleware/*",
+    "#models/*": "./src/models/*",
+    "#modules/*": "./src/modules/*",
+    "#repositories/*": "./src/repositories/*",
+    "#routes/*": "./src/routes/*",
+    "#services/*": "./src/services/*",
+    "#utils/*": "./src/utils/*",
+    "#config": "./src/config.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf node_modules .turbo"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^9.39.0",
+    "mongodb-memory-server": "^10.4.3",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.33",
+    "@ai-sdk/mcp": "^1.0.7",
+    "@ai-sdk/openai": "^3.0.12",
+    "@aws-sdk/client-s3": "^3.969.0",
+    "@aws-sdk/lib-storage": "^3.969.0",
+    "@aws-sdk/s3-request-presigner": "^3.969.0",
+    "@classytic/mongokit": "^3.1.0",
+    "@classytic/vixel": "^0.1.0",
+    "ai": "^6.0.42",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "fluent-ffmpeg": "^2.1.3",
+    "jsonwebtoken": "^9.0.3",
+    "jszip": "^3.10.1",
+    "mongoose": "^9.1.3",
+    "multer": "^2.0.2",
+    "multer-s3": "^3.0.1",
+    "playwright": "^1.58.1",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "sharp": "^0.34.5",
+    "socket.io": "^4.8.3",
+    "zod": "^4.3.5"
+  }
+}
